@@ -1,0 +1,75 @@
+tail -f /var/log/mosquitto/mosquitto.log
+1774461158: Sending PUBACK to wear_1774459593662 (Mid: 231)
+1774461159: Received PUBLISH from wear_1774459593662 (d0, q1, r0, m232, 'uwb/target_mac', ... (35 bytes))
+1774461159: Sending PUBACK to wear_1774459593662 (Mid: 232)
+1774461161: Received PUBLISH from wear_1774459593662 (d0, q1, r0, m233, 'uwb/battery_level', ... (3 bytes))
+1774461161: Sending PUBACK to wear_1774459593662 (Mid: 233)
+1774461162: Received PUBLISH from wear_1774459593662 (d0, q1, r0, m234, 'uwb/target_mac', ... (35 bytes))
+1774461162: Sending PUBACK to wear_1774459593662 (Mid: 234)
+1774461207: Error in poll: Interrupted system call.
+1774461207: mosquitto version 1.4.10 terminating
+1774461207: mosquitto version 1.4.10 (build date Tue, 26 Oct 2021 22:24:15 +0200) starting
+1774461207: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774461207: Opening ipv4 listen socket on port 1883.
+1774461207: Opening ipv6 listen socket on port 1883.
+1774461292: New connection from 192.168.178.29 on port 1883.
+1774461292: New client connected from 192.168.178.29 as 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (c1, k60).
+1774461292: Sending CONNACK to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (0, 0)
+1774461292: Received SUBSCRIBE from 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461292: 	uwb/target_mac (QoS 0)
+1774461292: 001f03a8-1ec5-47f0-8af6-eca26c6ba454 0 uwb/target_mac
+1774461292: Sending SUBACK to 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461352: Received PINGREQ from 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461352: Sending PINGRESP to 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461397: New connection from 192.168.178.46 on port 1883.
+1774461397: New client connected from 192.168.178.46 as wear_1774461399066 (c1, k60).
+1774461397: Sending CONNACK to wear_1774461399066 (0, 0)
+1774461397: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m1, 'uwb/battery_level', ... (3 bytes))
+1774461397: Sending PUBACK to wear_1774461399066 (Mid: 1)
+1774461397: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m2, 'uwb/battery_level', ... (3 bytes))
+1774461397: Sending PUBACK to wear_1774461399066 (Mid: 2)
+1774461398: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m3, 'uwb/target_mac', ... (35 bytes))
+1774461398: Sending PUBACK to wear_1774461399066 (Mid: 3)
+1774461398: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461401: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m4, 'uwb/battery_level', ... (3 bytes))
+1774461401: Sending PUBACK to wear_1774461399066 (Mid: 4)
+1774461401: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m5, 'uwb/target_mac', ... (35 bytes))
+1774461401: Sending PUBACK to wear_1774461399066 (Mid: 5)
+1774461401: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461404: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m6, 'uwb/battery_level', ... (3 bytes))
+1774461404: Sending PUBACK to wear_1774461399066 (Mid: 6)
+1774461405: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m7, 'uwb/target_mac', ... (35 bytes))
+1774461405: Sending PUBACK to wear_1774461399066 (Mid: 7)
+1774461405: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461408: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m8, 'uwb/battery_level', ... (3 bytes))
+1774461408: Sending PUBACK to wear_1774461399066 (Mid: 8)
+1774461409: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m9, 'uwb/target_mac', ... (35 bytes))
+1774461409: Sending PUBACK to wear_1774461399066 (Mid: 9)
+1774461409: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461413: Received PINGREQ from 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461413: Sending PINGRESP to 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461461: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m10, 'uwb/battery_level', ... (3 bytes))
+1774461461: Sending PUBACK to wear_1774461399066 (Mid: 10)
+1774461461: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m11, 'uwb/battery_level', ... (3 bytes))
+1774461461: Sending PUBACK to wear_1774461399066 (Mid: 11)
+1774461462: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m12, 'uwb/target_mac', ... (35 bytes))
+1774461462: Sending PUBACK to wear_1774461399066 (Mid: 12)
+1774461462: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461465: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m13, 'uwb/battery_level', ... (3 bytes))
+1774461465: Sending PUBACK to wear_1774461399066 (Mid: 13)
+1774461465: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m14, 'uwb/target_mac', ... (35 bytes))
+1774461465: Sending PUBACK to wear_1774461399066 (Mid: 14)
+1774461465: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461468: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m15, 'uwb/battery_level', ... (3 bytes))
+1774461468: Sending PUBACK to wear_1774461399066 (Mid: 15)
+1774461469: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m16, 'uwb/target_mac', ... (35 bytes))
+1774461469: Sending PUBACK to wear_1774461399066 (Mid: 16)
+1774461469: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461472: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m17, 'uwb/battery_level', ... (3 bytes))
+1774461472: Sending PUBACK to wear_1774461399066 (Mid: 17)
+1774461473: Received PUBLISH from wear_1774461399066 (d0, q1, r0, m18, 'uwb/target_mac', ... (35 bytes))
+1774461473: Sending PUBACK to wear_1774461399066 (Mid: 18)
+1774461473: Sending PUBLISH to 001f03a8-1ec5-47f0-8af6-eca26c6ba454 (d0, q0, r0, m0, 'uwb/target_mac', ... (35 bytes))
+1774461473: Received PINGREQ from 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461473: Sending PINGRESP to 001f03a8-1ec5-47f0-8af6-eca26c6ba454
+1774461483: Socket error on client 001f03a8-1ec5-47f0-8af6-eca26c6ba454, disconnecting.

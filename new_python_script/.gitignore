@@ -1,0 +1,20 @@
+# Excluir todo por defecto
+/*
+
+# Salvo estos archivos y directorios
+!.gitignore
+!uci
+!uqt_utils
+!test_watches_movement_v2.py
+!test_anchors.sh
+!requirements.txt
+!run_fira_twr.py
+!scheduler-metrics
+!scheduler_v2_metrics_fallos.py
+!scheduler_v_mock_roundrobin.py
+!mqtt_uwb_v2_2_withBrain.py
+!mqtt_uwb_v2_2_withBrain_wondows.py
+!metrics
+!data
+venv/
+__pycache__/
